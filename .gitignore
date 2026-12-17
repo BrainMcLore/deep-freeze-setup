@@ -1,0 +1,16 @@
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/Cargo.toml
+!/Cargo.lock
+!/build.rs
+!/fixture.py
+!/src/
+!/src/main.rs
+!/src/design.rs
+!/src/links.rs
+!/src/prism.rs
+!/.github/
+!/.github/workflows/
+!/.github/workflows/test.yml
